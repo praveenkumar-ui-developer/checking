@@ -120,7 +120,7 @@ function App() {
 
         <div style={{ padding: "30px" }}>
 
-            <h2>Private  Application</h2>
+            <h2>public  Application</h2>
 
             {!joined ? (
 
