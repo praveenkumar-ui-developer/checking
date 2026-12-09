@@ -2,7 +2,6 @@
 import { useEffect, useRef, useState } from "react";
 import { io } from "socket.io-client";
 // import axios from "axios";
-import dotenv, { config } from 'dotenv'
 
 function App() {
     let a=import.meta.env.VITE_HELLO
@@ -120,7 +119,7 @@ function App() {
 
         <div style={{ padding: "30px" }}>
 
-            <h2>public  Application</h2>
+            <h2>Private  Application</h2>
 
             {!joined ? (
 
